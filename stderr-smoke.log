@@ -1,0 +1,13 @@
+[pi-acp 2026-08-19T14:44:07.693Z] pi-acp v0.1.0 starting (pi=pi args=[] keepalive=10s ui=auto-approve noSession=false)
+[pi-acp 2026-08-19T14:44:07.695Z] session/new: ignoring 1 MCP server(s) [fake-buzz] — pi has no MCP support; the system prompt's CLI tools cover this surface
+[pi-acp 2026-08-19T14:44:07.695Z] session bd238c4a: system prompt (68 chars) → /home/lohit/.pi/agent/pi-acp/logs/bd238c4a-b16a-41b3-a1e6-12916769d624.system-prompt.md
+[pi-acp 2026-08-19T14:44:07.696Z] session bd238c4a (smoke): spawning pi "--mode" "rpc" "--append-system-prompt" "You are a test agent. Be concise. Complete the task with your tools." in /tmp/pi-acp-test-Qf1my3
+[pi-acp 2026-08-19T14:44:08.092Z] session bd238c4a: models — current=spark-qwen-q8/qwen3.8-27b-q8, available=13
+[pi-acp 2026-08-19T14:44:08.593Z] prompt → session bd238c4a (smoke): 112 chars, 0 image(s)
+[pi-acp 2026-08-19T14:44:26.264Z] session bd238c4a: turn settled (end_turn)
+[pi-acp 2026-08-19T14:44:26.265Z] prompt → session bd238c4a (smoke): 79 chars, 0 image(s)
+[pi-acp 2026-08-19T14:44:58.907Z] cancel ← session bd238c4a
+[pi-acp 2026-08-19T14:44:58.909Z] session bd238c4a: turn settled (cancelled)
+[pi-acp 2026-08-19T14:44:58.909Z] session bd238c4a: set_model {"provider":"spark-qwen-q8","modelId":"qwen3.8-27b-q8"}
+[pi-acp 2026-08-19T14:44:58.910Z] prompt → session bd238c4a (smoke): 22 chars, 0 image(s)
+[pi-acp 2026-08-19T14:45:10.393Z] session bd238c4a: turn settled (end_turn)
